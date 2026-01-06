@@ -1,0 +1,25 @@
+stateeeee [
+    {
+        "addons": [],
+        "created_at": "2024-11-14T12:23:53.000000Z",
+        "description": "A beverage is any liquid that is consumed for hydration, refreshment, or nourishment. Beverages are typically categorized into hot or cold, and can be alcoholic or non-alcoholic.",
+        "id": 50,
+        "image": "https://intechsol-developer.co/pizzerialimone/public/assets/images/catIcon/19305240.jpg",
+        "iname": "Beverage",
+        "item_images": [
+            [Object
+            ],
+            [Object
+            ],
+            [Object
+            ]
+        ],
+        "laravel_through_key": 9,
+        "menu_id": 50,
+        "price": "11",
+        "quantity": 1,
+        "special_instructions": "",
+        "totalPrice": 11,
+        "updated_at": "2024-11-14T12:23:53.000000Z"
+    }
+]

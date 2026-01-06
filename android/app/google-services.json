@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86864753341",
+    "project_id": "pizzeria-fb735",
+    "storage_bucket": "pizzeria-fb735.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86864753341:android:98e87a4d1376242c103dd4",
+        "android_client_info": {
+          "package_name": "com.pizzeria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_g8XUlL18OPnvqFTapoREj2WdHgU3aSA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
